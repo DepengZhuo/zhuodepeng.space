@@ -16,18 +16,17 @@
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/long-cang/index.css" />
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/great-vibes/index.css" />
   </noscript>
-  <script type="module" crossorigin src="./assets/index-gjrgOuts.js"></script>
-  <link rel="stylesheet" crossorigin href="./assets/index-BpWkge-a.css">
+  <script type="module" crossorigin src="./assets/index-TBz5gIhT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-Q7-GvPpZ.css">
 </head>
 <body class="intro-pending">
   <canvas id="scene" aria-label="3D 星河粒子圣诞树交互画布" tabindex="0"></canvas>
 
   <h1
     id="greeting"
-    class="greeting"
-    title="点击编辑祝福语（Enter 确认）"
-    aria-label="圣诞祝福语，点击可修改"
-  >Merry Christmas</h1>
+    class="greeting hidden"
+    aria-hidden="true"
+  ></h1>
 
   <div class="toolbar" role="toolbar" aria-label="圣诞树控制栏">
     <button id="btn-rotate" class="tool-btn icon-btn" title="暂停/继续旋转 (Space)" aria-label="暂停自动旋转">❚❚</button>
@@ -213,8 +212,8 @@
     </div>
   </div>
 
-  <div id="hint" class="hint">拖拽旋转 · 滚轮缩放 · 点击撒星光/照片 · G 抓照片 · Space 暂停 · X 星云</div>
-  <div class="brand-mark" aria-hidden="true">✧ Galaxy Christmas Tree ✧</div>
+  <div id="hint" class="hint hidden" aria-hidden="true"></div>
+  <div class="brand-mark hidden" aria-hidden="true"></div>
 
   <canvas id="blessing-finale" class="blessing-finale" role="img" hidden></canvas>
 
